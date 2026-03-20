@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Porsche Fans</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b0b0b;
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      background: black;
+      padding: 20px;
+      border-bottom: 2px solid gold;
+    }
+
+    header h1 {
+      color: gold;
+      margin: 0;
+    }
+
+    nav {
+      background: #111;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: gold;
+    }
+
+    section {
+      padding: 40px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      margin: 20px auto;
+      padding: 20px;
+      width: 80%;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(255,215,0,0.2);
+    }
+
+    img {
+      width: 80%;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      background: gold;
+      color: black;
+      font-weight: bold;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: orange;
+    }
+
+    footer {
+      background: black;
+      padding: 15px;
+      margin-top: 20px;
+      border-top: 2px solid gold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🏎️ Porsche World</h1>
+    <p>Velocidad, lujo y potencia</p>
+  </header>
+
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#modelos">Modelos</a>
+    <a href="#historia">Historia</a>
+  </nav>
+
+  <section>
+    <h2>Bienvenido 👋</h2>
+    <p>Descubre los increíbles autos de Porsche, una de las marcas más icónicas del mundo.</p>
+  </section>
+
+  <section id="modelos">
+    <div class="card">
+      <h2>🚗 Porsche 911</h2>
+      <p>El modelo más famoso de Porsche. Deportivo, elegante y potente.</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Porsche_911_Carrera_4S.jpg">
+    </div>
+
+    <div class="card">
+      <h2>⚡ Porsche Taycan</h2>
+      <p>El primer auto eléctrico de Porsche con alto rendimiento.</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Porsche_Taycan_4S.jpg">
+    </div>
+
+    <div class="card">
+      <h2>🔥 Porsche Cayenne</h2>
+      <p>Un SUV de lujo con potencia deportiva.</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Porsche_Cayenne.jpg">
+    </div>
+  </section>
+
+  <section id="historia">
+    <div class="card">
+      <h2>📜 Historia</h2>
+      <p>Porsche fue fundada en 1931 en Alemania y es conocida por sus autos deportivos de alto rendimiento.</p>
+      <button onclick="mensaje()">Ver más</button>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Porsche Fans | Página creada por Manzurx
+  </footer>
+
+  <script>
+    function mensaje() {
+      alert("🏎️ Porsche es sinónimo de velocidad y lujo 🏎️");
+    }
+  </script>
+
+</body>
+</html>
+<div class="card">
+  <h2>🚀 Porsche 918 Spyder</h2>
+  <p>Un superdeportivo híbrido con tecnología de Fórmula 1.</p>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Porsche_918_Spyder.jpg">
+</div>
+
+<div class="card">
+  <h2>🏁 Porsche Panamera</h2>
+  <p>Lujo, comodidad y velocidad en un solo auto.</p>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Porsche_Panamera.jpg">
+</div>
+.card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px gold;
+}
+html {
+  scroll-behavior: smooth;
+}
+<button onclick="info()">¿Por qué Porsche?</button>
+function info() {
+  alert("Porsche destaca por su ingeniería alemana, velocidad y diseño icónico.");
+}
+<section>
+  <div class="card">
+    <h2>🧠 Curiosidades</h2>
+    <p>🔹 El Porsche 911 se fabrica desde 1964</p>
+    <p>🔹 Porsche también participó en Le Mans</p>
+    <p>🔹 Es una de las marcas más exitosas en carreras</p>
+  </div>
+</section>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0b0b;
+  color: white;
+  text-align: center;
+}
+
+header {
+  padding: 20px;
+  font-size: 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav a {
+  margin: 5px 10px;
+  font-size: 14px;
+}
+
+section {
+  padding: 20px;
+}
+
+.card {
+  width: 90%;
+  margin: 15px auto;
+  padding: 15px;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+/* 🔥 RESPONSIVE para celular */
+@media (max-width: 600px) {
+
+  header h1 {
+    font-size: 18px;
+  }
+
+  nav {
+    flex-direction: column;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .card {
+    width: 95%;
+    padding: 10px;
+  }
+
+  h1, h2 {
+    font-size: 18px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  button {
+    width: 100%;
+    font-size: 14px;
+  }
+}
+<nav>
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  <div class="menu" id="menu">
+    <a href="#">Inicio</a>
+    <a href="#modelos">Modelos</a>
+    <a href="#historia">Historia</a>
+  </div>
+</nav>
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 600px) {
+  .menu {
+    display: none;
+    flex-direction: column;
+  }
+
+  .menu.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+function toggleMenu() {
+  document.getElementById("menu").classList.toggle("active");
+}
